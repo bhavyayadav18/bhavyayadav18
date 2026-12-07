@@ -9,7 +9,7 @@ B.Tech Computer Science student at Lovely Professional University, interested in
 
 ## Projects
 - [Student Performance Prediction](https://github.com/bhavyayadav18/student-performance-prediction): regression models to predict math scores
-- [SMS Spam Classifier (Firefly Algorithm)](https://github.com/bhavyayadav18/sms-spam-classifier-firefly): team project, Firefly Algorithm tuning Logistic Regression
+- [SMS Spam Classifier (Firefly Algorithm)](https://github.com/bhavyayadav18/sms-spam-classifier-firefly): Firefly Algorithm tuning Logistic Regression
 - [Expense Tracker CLI](https://github.com/bhavyayadav18/expense-tracker-python): Python command-line expense tracker
 
 ## Connect
